@@ -1,0 +1,35 @@
+/* Example build with drift: off-scale spacing, type and an off-palette blue. */
+body {
+  color: #111111;
+  background: #FFFFFF;
+  font-size: 15px;
+  line-height: 19px;
+}
+
+.page {
+  padding: 13px 40px;
+  gap: 18px;
+  margin-top: 0.4rem;
+}
+
+.card {
+  padding: 16px;
+  row-gap: 6px;
+  border: 1px solid #DDDDDD;
+}
+
+.title {
+  font-size: 1.0625rem;
+  line-height: 28px;
+}
+
+.button {
+  background: #3A7BD5;
+  color: #FFFFFF;
+  outline: 2px solid rgb(58, 123, 213);
+}
+
+.muted {
+  font-size: 17px;
+  color: #5C5C5C;
+}

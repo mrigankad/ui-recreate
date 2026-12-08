@@ -1,0 +1,19 @@
+{
+  "_notes": "Copy to spec.json and fill in measured values. Keys starting with an underscore are ignored by check_tokens.py. spacing and fontSizes are px numbers. colors is a flat list of uppercase #RRGGBB values. lineHeights is optional. roles maps names to the colors list for humans and is not read by the checker.",
+  "_source": "Reference screenshot name, date measured, screen size in px (for example 1440 x 900).",
+  "grid": {"columns": 12, "gutter": 24, "margin": 64, "containerMax": 1280},
+  "spacing": [4, 8, 12, 16, 24, 32, 40, 48],
+  "fontSizes": [14, 16, 20, 24, 32, 40],
+  "lineHeights": [20, 24, 28, 32, 36, 44],
+  "fontFamily": {"display": "Product A Sans (placeholder)", "text": "Inter (placeholder)"},
+  "colors": ["#FFFFFF", "#F4F4F2", "#111111", "#5C5C5C", "#DDDDDD", "#1F4FD8"],
+  "roles": {
+    "background": "#FFFFFF",
+    "surface": "#F4F4F2",
+    "text": "#111111",
+    "muted": "#5C5C5C",
+    "border": "#DDDDDD",
+    "accent": "#1F4FD8"
+  },
+  "rows": {"minHeight": 32, "maxHeight": 40}
+}
